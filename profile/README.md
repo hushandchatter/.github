@@ -1,4 +1,4 @@
-# 🚀 Projeto de Desenvolvimento de Software — Sistema de Gestão de Incubadoras
+# Projeto de Desenvolvimento de Software — Sistema de Gestão de Incubadoras
 
 <p align="center">
   <img src="https://img.shields.io/badge/Projeto-Extensão%20Universitária-2563EB?style=for-the-badge&logo=github" alt="Projeto de Extensão Universitária"/>
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>💻 Tecnologia, conhecimento e inovação a serviço do empreendedorismo.</i>
+  <i>Tecnologia, conhecimento e inovação a serviço do empreendedorismo.</i>
 </p>
 
 ---
